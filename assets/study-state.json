@@ -1,14 +1,14 @@
 {
   "city": "New York",
   "timezone": "America/New_York",
-  "temperature_c": 12.5,
-  "weather": "clear",
-  "weather_label": "Clear",
-  "weather_code": 0,
-  "phase": "day",
-  "observed_at": "2026-12-13T18:30:00+00:00",
-  "observed_label": "Dec 13, 13:30 EST",
-  "sunrise": "2026-12-13T07:11:18-05:00",
-  "sunset": "2026-12-13T16:28:56-05:00",
+  "temperature_c": 9.6,
+  "weather": "cloud",
+  "weather_label": "Overcast",
+  "weather_code": 3,
+  "phase": "night",
+  "observed_at": "2026-12-14T08:15:00+00:00",
+  "observed_label": "Dec 14, 03:15 EST",
+  "sunrise": "2026-12-14T07:12:03-05:00",
+  "sunset": "2026-12-14T16:29:10-05:00",
   "source": "https://open-meteo.com/"
 }

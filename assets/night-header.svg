@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
   <title id="title">陆天 — night in the study</title>
-  <desc id="desc">A quiet night study overlooking New York. Overcast, 4 degrees Celsius. A cat rests on the window sill beside books, a lamp, and warm coffee. Weather observed Dec 29, 22:45 EST.</desc>
+  <desc id="desc">A quiet night study overlooking New York. Snow, 0 degrees Celsius. A cat rests on the window sill beside books, a lamp, and warm coffee. Weather observed Dec 30, 06:15 EST.</desc>
   <defs>
     <linearGradient id="room" x2="1" y2="1"><stop stop-color="#152337"/><stop offset="1" stop-color="#1D3047"/></linearGradient>
     <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#203B56"/><stop offset="1" stop-color="#29445C"/></linearGradient>
@@ -58,7 +58,7 @@
     <g fill="#CFDCCF" class="city-lights city-lights-b" opacity=".7">
       <rect x="617" y="135" width="3" height="4" rx=".5"/><rect x="728" y="144" width="3" height="4" rx=".5"/><rect x="762" y="124" width="3" height="4" rx=".5"/><rect x="674" y="154" width="3" height="4" rx=".5"/><rect x="719" y="165" width="3" height="4" rx=".5"/><rect x="807" y="170" width="3" height="4" rx=".5"/>
     </g>
-    <g class="clouds" fill="#71859B" opacity=".64"><path d="M609 80q-5-10 8-13 4-17 22-11 13-8 21 5 17-2 18 12 13 0 13 10h-82Z"/><path d="M750 95q-4-9 8-11 4-13 18-10 10-7 19 5 14-2 17 10 11 0 12 9h-74Z"/></g>
+    <g class="clouds" fill="#71859B" opacity=".64"><path d="M609 80q-5-10 8-13 4-17 22-11 13-8 21 5 17-2 18 12 13 0 13 10h-82Z"/><path d="M750 95q-4-9 8-11 4-13 18-10 10-7 19 5 14-2 17 10 11 0 12 9h-74Z"/></g><g class="snow" opacity=".8"><circle cx="611" cy="12" r="2.1"/><circle cx="643" cy="55" r="1.6"/><circle cx="677" cy="4" r="1.6"/><circle cx="711" cy="84" r="2.1"/><circle cx="747" cy="30" r="1.6"/><circle cx="781" cy="66" r="1.6"/><circle cx="817" cy="9" r="2.1"/><circle cx="837" cy="111" r="1.6"/><circle cx="625" cy="136" r="1.6"/><circle cx="662" cy="182" r="2.1"/><circle cx="696" cy="125" r="1.6"/><circle cx="731" cy="199" r="1.6"/><circle cx="768" cy="143" r="2.1"/><circle cx="804" cy="184" r="1.6"/><circle cx="831" cy="222" r="1.6"/></g><g transform="translate(14 55)"><g class="snow snow-b"><circle cx="611" cy="12" r="2.1"/><circle cx="643" cy="55" r="1.6"/><circle cx="677" cy="4" r="1.6"/><circle cx="711" cy="84" r="2.1"/><circle cx="747" cy="30" r="1.6"/><circle cx="781" cy="66" r="1.6"/><circle cx="817" cy="9" r="2.1"/><circle cx="837" cy="111" r="1.6"/><circle cx="625" cy="136" r="1.6"/><circle cx="662" cy="182" r="2.1"/><circle cx="696" cy="125" r="1.6"/><circle cx="731" cy="199" r="1.6"/><circle cx="768" cy="143" r="2.1"/><circle cx="804" cy="184" r="1.6"/><circle cx="831" cy="222" r="1.6"/></g></g>
     <path d="M605 35H697L605 127Z" fill="#B0CDDF" opacity=".025"/>
   </g>
   <path d="M720 31V201" stroke="#50647A" stroke-width="5"/>

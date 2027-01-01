@@ -1,13 +1,13 @@
 {
   "city": "New York",
   "timezone": "America/New_York",
-  "temperature_c": 5.5,
+  "temperature_c": 2.3,
   "weather": "clear",
   "weather_label": "Clear",
   "weather_code": 0,
-  "phase": "day",
-  "observed_at": "2027-01-01T18:15:00+00:00",
-  "observed_label": "Jan 01, 13:15 EST",
+  "phase": "night",
+  "observed_at": "2027-01-01T23:45:00+00:00",
+  "observed_label": "Jan 01, 18:45 EST",
   "sunrise": "2027-01-01T07:19:53-05:00",
   "sunset": "2027-01-01T16:39:06-05:00",
   "source": "https://open-meteo.com/"
